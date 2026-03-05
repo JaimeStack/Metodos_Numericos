@@ -1,0 +1,22 @@
+Tarea #8: Método de Rayleigh, QR, Subespacio, Gradiente conjugado y precondicionador de Jacobi 
+Hecho en Linux
+
+Compilación para los programas: 
+gcc nombre_del_programa.c linalg.c linalg.h -lm -o nombre_del_programa
+
+Ejecución para el método de Iteración en subespacio: ./nombre_del_programa #Matrix #número_de_eigenvalores
+Ejecución para el método de Gradiente conjugado, precondicionar de Jacobi y QR: ./nombre_del_programa #Matrix #Vector
+
+Ejemplo:
+1 Ejecución para el método de Iteración en subespacio: ./nombre_del_programa #Matrix #número_de_eigenvalores 
+2 ./QR IN/Eigen_125x125.txt IN/V_sys_125x1.txt
+3 ./Rayleight IN/Eigen_5x5.txt 
+4 ./GradienteConjugado IN/Eigen_125x125.txt IN/V_sys_125x1.txt
+5 ./Precondicionador IN/Eigen_3x3.txt IN/V_sys_3
+ 
+En los tres programas:
+
+	1. Se leen los argumentos de la terminal
+	2. Se leen los archivos
+	3. Se llama a la función del método, ya sea para encontrar eigenvalores/eigenvectores, factorizar o resolver sistemas de ecuaciones
+	4. Se escribe un archivo en la carpeta OUT con los resultados 

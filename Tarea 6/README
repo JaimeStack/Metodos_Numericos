@@ -1,0 +1,16 @@
+Tarea #6: Método de Jacobi y Gauss-Seidel
+Hecho en Linux
+Compilación: gcc nombre_del_programa.c linalg.c linalg.h -lm -o nombre_del_programa
+Ejecución: ./nombre_del_programa #Matrix #Vector
+
+Ejemplo:
+1 ./Jacobi IN/SmallMatrix.txt IN/SmallVector.txt 
+2 ./GaussSeidel IN/SmallMatrix.txt IN/SmallVector.txt 
+
+En el programa:
+
+	1. Se leen los argumentos de la terminal
+	2. Se construye la matriz para el método numérico
+	3. Se construye el vector para el método numérico
+	4. Se llama a la función del método numérico donde se resuelve, de manera iterativa, el sistema de ecuaciones
+	5. Se escribe un txt en la carpeta OUT con los resultados 

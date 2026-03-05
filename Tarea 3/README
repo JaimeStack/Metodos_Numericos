@@ -1,0 +1,18 @@
+INSTRUCCIONES PARA COMPILAR Y EJECUTRAR LOS PROGRAMAS
+Todos los códigos fueron realizados en C, por lo que la manera de compi-
+lar y correr es la misma para todos. Para compilar y correr los programas, en
+un sistema operativo linux, debemos abrir una terminal en el directorio donde
+se encuentre nuestro programa. Una vez en el directorio será necesario escribir
+”gcc ’nombre del programa’.c -o ’nombre del programa’ -lm”, esto nos compi-
+lará el programa y creará un archivo de salida con el nombre del programa.
+Para correrlo será necesario escribir en la terminal, ubicado en el directorio del
+programa, ”./’nombre del programa’”, esto iniciará la corrida del programa en
+la terminal. A continuación se deberán serguir las instrucciones impresas en la
+terminal, en caso que las haya, para inicializar los valores de los programas.
+
+FUNCIONAMIENTO DE LOS PROGRAMAS
+los programas, al ser ejecutados, piden al usuario ingresar la dimensión y 
+entradas de la matriz y el vector. El usuario deberá ingresar dichos datos
+y después el programa realizará los calculos que se requieran para llegar
+al vector solución. Se utilizaron los métodos vistos en clase y los algoritmos
+proporcionados por el profesor.

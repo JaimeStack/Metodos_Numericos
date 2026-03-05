@@ -1,0 +1,54 @@
+Para la función sin(x):
+Las integrales de su función en el intervalo (0.000000, 0.785398) son: 
+Para Newton cotas abiertas:
+N = 0: 0.300559
+N = 1: 0.297988
+N = 2: 0.292859
+N = 3: 0.292869
+Para Newton cotas cerradas:
+N = 1: 0.277680
+N = 2: 0.292933
+N = 3: 0.292911
+N = 4: 0.292893
+Para Cuadratura Gaussiana:
+N = 1: 0.408448
+N = 2: 0.292867
+N = 3: 0.292893
+N = 4: 0.292893
+N = 5: 0.292893
+Para la función x^2 ln(x):
+Las integrales de su función en el intervalo (1.000000, 1.500000) son: 
+Para Newton cotas abiertas:
+N = 0: 0.174331
+N = 1: 0.180313
+N = 2: 0.192272
+N = 3: 0.192268
+Para Newton cotas cerradas:
+N = 1: 0.228074
+N = 2: 0.192245
+N = 3: 0.192253
+N = 4: 0.192259
+Para Cuadratura Gaussiana:
+N = 1: 0.544784
+N = 2: 0.192269
+N = 3: 0.192259
+N = 4: 0.192259
+N = 5: 0.192259
+Para la función x^2 e^-x:
+Las integrales de su función en el intervalo (0.000000, 1.000000) son: 
+Para Newton cotas abiertas:
+N = 0: 0.151633
+N = 1: 0.153900
+N = 2: 0.159043
+N = 3: 0.159514
+Para Newton cotas cerradas:
+N = 1: 0.183940
+N = 2: 0.162402
+N = 3: 0.161410
+N = 4: 0.160611
+Para Cuadratura Gaussiana:
+N = 1: 0.265706
+N = 2: 0.159410
+N = 3: 0.160595
+N = 4: 0.160603
+N = 5: 0.160603

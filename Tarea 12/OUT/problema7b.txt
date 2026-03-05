@@ -1,0 +1,4 @@
+Solución por medio del método de punto fijo: (0.500000, 0.000000, -0.523599)
+Solución por medio del método de Newton: (0.500000, -0.000000, -0.523599)
+Solución por medio del método de Broyden: (0.500000, 0.000000, -0.523599)
+Solución por medio del método del gradiente conjugado: (0.499089, -0.000560, -0.523630)

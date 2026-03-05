@@ -1,0 +1,5 @@
+El polinomio es: 
+-0.000049 + 0.000022x^1 + 0.999998x^2 
+El resultado de interpolar 1.500000 es: 2.249979
+El resultado de interpolar 2.500000 es: 6.249994
+El resultado de interpolar 11.000000 es: 120.999966

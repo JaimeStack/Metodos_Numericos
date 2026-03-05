@@ -1,0 +1,11 @@
+La solución al sistema de ecuaciones es: 
+| -nan |
+| -nan |
+| -nan |
+| -nan |
+
+Ax - b = 
+| -nan |
+| -nan |
+| -nan |
+| -nan |

@@ -1,0 +1,5 @@
+La función es: 
+-nane^(x - 1.000000)^2 + -nane^(x - 2.000000)^2 + -nane^(x - 3.000000)^2 + -nane^(x - 4.000000)^2 
+El resultado de interpolar 1.500000 es: -nan
+El resultado de interpolar 2.500000 es: -nan
+El resultado de interpolar 11.000000 es: -nan

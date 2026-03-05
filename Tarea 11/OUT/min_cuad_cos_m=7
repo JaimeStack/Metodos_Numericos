@@ -1,0 +1,5 @@
+La función es: 
+0.174417 + 0.322161cos(pi x 1 / 6) + 0.255604cos(pi x 2 / 6) + 0.166189cos(pi x 3 / 6) + 0.078683cos(pi x 4 / 6) + 0.024813cos(pi x 5 / 6) + -0.007273cos(pi x 6 / 6) + -0.014596cos(pi x 7 / 6) 
+El resultado de interpolar 0.200000 es: 0.979527
+El resultado de interpolar 2.500000 es: -0.003667
+El resultado de interpolar 3.150000 es: -0.000330

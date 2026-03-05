@@ -1,0 +1,22 @@
+Tarea #7: Método de Potencia y Potencia Inversa
+Hecho en Linux
+
+Compilación para el método de potencia y potencia inversa: 
+gcc nombre_del_programa.c linalg.c linalg.h -lm -o nombre_del_programa
+
+Compilación para el método de Jacobi:
+gcc nombre_del_programa.c linalg.c linalg.h solvers.c solvers.h -lm -o nombre_del_programa
+
+Ejecución para el método de potencia y potencia inversa: ./nombre_del_programa #Matrix #número_de_eigenvalores
+Ejecución para el método de Jacobi: ./nombre_del_programa #Matrix
+Ejemplo:
+1 ./MetodoPotencia IN/Eigen_3x3.txt 3 
+2 ./PotenciaInversa IN/Eigen_3x3.txt 3 
+3 ./EigenJacobi IN/Eigen_3x3.txt 
+
+En los tres programas:
+
+	1. Se leen los argumentos de la terminal
+	2. Se leen los archivos
+	3. Se llama a la función del método numérico donde se encuentran los eigenvalores y eigenvectores de manera iterativa
+	4. Se escribe, dentro de la misma función, un txt en la carpeta OUT con los resultados 

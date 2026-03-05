@@ -1,0 +1,7 @@
+Q=1000.000000, K=1.000000, phi_0=0.000000, phi_n=100.000000, n=2, L=2.500000 
+El vector solución con las variaciones de temperatura es: 
+| 9400.000000 |
+| 12550.000000 |
+| 9450.000000 |
+la temperatura del nodo central es: 
+12550.000000

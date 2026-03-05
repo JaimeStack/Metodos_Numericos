@@ -1,0 +1,36 @@
+Tarea #10: Métodos de interpolación 2 
+Hecho en Linux
+Compilación para los programas: 
+gcc nombre_del_programa.c linalg.c linalg.h -lm -o nombre_del_programa
+
+Ejecución para el método de Hermite: ./nombre_del_programa #n-1 #z #vector_x #vector_fx #vector_f'x
+Ejecución para natural cubic spline: ./nombre_del_programa #n-1 #vector_x #vector_fx #vector_z
+Ejecución para clamped cubic spline: ./nombre_del_programa #n-1 #vector_x #vector_fx #vector_z #vector_f'x
+
+Ejemplos:
+1 ./Hermite 3 0.34 IN/problema1_2_x.txt IN/problema1_2_f.txt IN/problema1_2_df.txt
+2 ./Natural_cubic 20 IN/problema2_x.txt IN/problema2_fx.txt IN/problema2_z.txt
+3 ./clamped_cubic 8 IN/problema3_curve1_x.txt IN/problema3_curve1_fx.txt IN/problema3_curve1_z.txt IN/problema3_curve1_dfx.txt 
+ 
+En los tres programas:
+
+	1. Se leen los argumentos de la terminal
+	2. Se leen los archivos
+	3. Se llama a la función del método de interpolación
+	4. Se escribe un archivo en la carpeta OUT con los resultados 
+
+Para la compilación de los programas para generar puntos intermedios: gcc nombre_del_programa -o nombre_del_programa
+Para la ejecución de los programas para generar puntos intermedios: ./nombre_del_programa
+En estos programas:
+	1. Se generan 1000 o 100 puntos intermedios, dependiendo de si es el problema 2 o 3, que inician en el inicio 
+	   del intervalo y finalizan al final del intervalo
+	2. Se escribe un archivo de texto en formato de vector en la carpeta OUT con los puntos intermedios
+
+Para la ejecución de los programa para graficar en python, es necesario tener instalada la librería de matplotlib.pyplot en un ambiente viertual.
+
+Ejecución para el código de python: (Una vez dentro del ambiente virtual, con la librería instalada, y en el directorio donde se encuentra el programa) python nombre_del_programa
+
+En este programa:
+	1. Se leen los archivos de texto en formato vector con los puntos intermedios y sus interpolaciones 
+	2. Se genera la gráifca de los puntos interpolados
+	3. se guarda en el directorio una imagen con la gŕaifca con el nombre del problema que se grafique

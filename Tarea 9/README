@@ -1,0 +1,29 @@
+Tarea #9: Métodos de interpolación
+Hecho en Linux
+
+Compilación para los programas: 
+gcc nombre_del_programa.c linalg.c linalg.h -lm -o nombre_del_programa
+
+Ejecución para el método de Taylor: ./nombre_del_programa #n #x_0 #x #n-ésimas_derivadas_de_f(x)
+Ejecución para los métodos de Lagrange, Neville y Newton: ./nombre_del_programa #n #z #vector_x #vector_y
+
+Ejemplos:
+1 ./Taylor 10 0 1.0 IN/exp_0.txt
+2 ./Lagrange 4 0.4 IN/problema5_x.txt IN/problema5_y.txt 
+3 ./Neville 4 0.4 IN/problema5_x.txt IN/problema5_y.txt  
+4 ./Newton_difference 4 0.4 IN/problema5_x.txt IN/problema5_y.txt 
+ 
+En los tres programas:
+
+	1. Se leen los argumentos de la terminal
+	2. Se leen los archivos
+	3. Se llama a la función del método de interpolación
+	4. Se escribe un archivo en la carpeta OUT con los resultados 
+
+Para la ejecución del programa para graficar en python graficas_problema6.py, es necesario tener instalada la librería de matplotlib.pyplot en un ambiente viertual.
+
+Ejecución para el código de python: (Una vez dentro del ambiente virtual, con la librería instalada, y en el directorio donde se encuentra el programa) python graficas_problema6.py
+
+En este programa: 
+	1. Se genera la gráifca de los puntos del problema 6
+	2. se guarda en el directorio una imagen con la gŕaifca con el nombre de problema6.png

@@ -1,0 +1,19 @@
+INSTRUCCIONES PARA COMPILAR Y EJECUTRAR LOS PROGRAMAS
+Para correr los programas, en un sistema operativo linux, es necesario ingre-
+sar en la terminal a un ambiente virtual donde se tengan instaladas las librerı́as
+utilizadas por el programa, usualmente matplotlib y PrettyTable. La librerı́a
+math ya deberı́a de estar implementada por defecto en Python. Una vez dentro
+del ambiente virtual nos localizamos en el directorio del programa y escribire-
+mos en la terminal “python ’nombre del programa’.py”, esto dará inicio a la
+corrida del programa donde, en el directorio, se crearán los archivos de salida
+del programa.
+En dado caso que se impriman instrucciones en la terminal el usuario deberá 
+seguirlas. 
+En el PDF anexo se especifican los parámetros utilizados para cada problema.
+
+FUNCIONAMIENTO DE LOS PROGRAMAS
+En la clase se nos proporcinarón los algoritmos, los programas son una traducción
+directa del algoritmo al lenguaje de programación python. 
+En los comentarios del código se puede encontrar una explicación de algunos de los 
+procesos que pudieran causar dudas. 
+Para una explicación de los resultados y derivados del programa porfavor revisar el PDF adjunto.

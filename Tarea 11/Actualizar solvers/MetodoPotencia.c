@@ -1,0 +1,119 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include "linalg.h"
+#include <math.h>
+
+// método para calcular los m eigenvalores más grandes
+double *MetodoPotencia(double **matriz, double *v0, int dim, int m)
+{
+    if(m > dim){
+        printf("No se pueden calcular %d eigenvalores para una matriz de dimensión %d\n", m, dim);
+        exit(1);
+    }
+
+    double *v1;
+    double tol = 1e-10;
+    double lambda_viejo = 0.0;
+    double lambda;
+    double denom;
+    double num;
+    // donde guardo los eigenvalores y los eigenvectores
+    double *eigens = (double*)malloc(m * sizeof(double));
+    double **eigenvec = createMatrix0s(m, dim);
+    int k = 0;
+    double *factor = (double *)calloc(m, sizeof(double));
+
+    while (k < m)
+    {
+        if (k > 0)
+        {
+            for (int i = 0; i < k; i++)
+            {
+                factor[i] = multiplyVV(v0, eigenvec[i], dim);
+            }
+
+            for (int i = 0; i < k; i++)
+            {
+                for (int j = 0; j < dim; j++)
+                {
+                    v0[j] -= (factor[i] * eigenvec[i][j]);
+                }
+            }
+        }
+
+        v0 = normalizeVector(v0, dim);
+        v1 = multiplyMV(matriz, dim, dim, v0);
+        num = multiplyVV(v1, v1, dim);
+        denom = multiplyVV(v1, v0, dim);
+
+        if (denom <= 2.22044604925031308085e-16)
+        {
+            printf("Error división entre 0\n");
+            exit(1);
+        }
+
+        lambda = num / denom;
+
+        if (fabs(lambda - lambda_viejo) < tol)
+        {
+
+            eigens[k] = lambda;
+            v1 = normalizeVector(v1, dim);
+            for (int i = 0; i < dim; i++)
+            {
+                eigenvec[k][i] = v1[i];
+            }
+            free(v1); //lo libero porque si no hay fugas de memoria
+            k++;
+        }
+        else
+        {
+            for (int i = 0; i < dim; i++)
+            {
+                v0[i] = v1[i];
+            }
+            free(v1); //libero para evitar fugas de memoria
+            lambda_viejo = lambda;
+        }
+    }
+
+    freeMatrix(eigenvec, m, dim);
+    free(factor);
+
+    return eigens;
+}
+
+int main(int argc, char *argv[])
+{
+
+    if (argc != 3)
+    {
+        printf("Favor de ingresar la matriz como bandera y el número de eigenvalores a calcular\n");
+        return 1;
+    }
+
+    int renglones, columnas;
+    double **matriz = readMatrix((char *)argv[1], &renglones, &columnas);
+    double *v0 = (double *)calloc(renglones, sizeof(double));
+
+    //inicializo el vector que se utilizará para la primera iteración
+    for (int i = 0; i < renglones; i++)
+    {
+        v0[i] = 1;
+    }
+
+    int m;
+    //leo por bandera el número de eigenvalores
+    m = atoi(argv[2]);
+    double *lambda = MetodoPotencia(matriz, v0, renglones, m);
+
+    for(int i = 0; i < m; i++){
+
+        printf("eigenvalor %d= %lf\n", i + 1, lambda[i]);
+    }
+
+    freeMatrix(matriz, renglones, columnas);
+    free(v0);
+    free(lambda);
+    return 0;
+}

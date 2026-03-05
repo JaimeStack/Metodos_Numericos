@@ -1,0 +1,19 @@
+Las derivadas de su función en x0 = 1.300000, con h = 0.100000 son:
+Primeras derivadas: 
+Hacia adelante: 28.191145
+Hacia atrás: 24.526950
+Hacia centrada (three point mid point): 26.359048
+Hacia three point end point: 26.111764
+Hacia five point mid point: 26.281470
+Hacia five point end point: 26.280000
+La segunda derivada es: 36.641954
+
+Las derivadas de su función en x0 = 1.300000, con h = 0.010000 son:
+Primeras derivadas: 
+Hacia adelante: 26.465448
+Hacia atrás: 26.099508
+Hacia centrada (three point mid point): 26.282478
+Hacia three point end point: 26.280145
+Hacia five point mid point: 26.281705
+Hacia five point end point: 26.281705
+La segunda derivada es: 36.594020

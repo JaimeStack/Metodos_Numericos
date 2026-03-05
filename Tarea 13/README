@@ -1,0 +1,24 @@
+Tarea #13: Métodos clásicos de soluciones de EDO's
+Hecho en Linux
+
+Se creó un archivo Makefile el cual se encargar de la compilación con las librerías de todos los programas.
+Solamente es necesario, en una terminal linux, posicionarse en el directorio donde se tienen los programas y asegurarse de que esté también el archivo Makefile
+
+Compilación para todos los programas: make nombre_del_programa
+Ejemplo: make problema1
+Ejecución para todos los programas: ./nombre_del_programa
+Ejemplo: ./problema1
+
+
+
+En todos los programas: 
+	1. Se llaman las funciones de las librerías para resolver el problema 
+	2. Se escriben archivos de texto en la carpeta OUT con los resultados
+	
+
+Adicionalmente, para los programas en python para graficar, es necesario tener instalada la librería de matplotlib.pyplot en un ambiente viertual.
+
+Ejecución para el código de python: (Una vez dentro del ambiente virtual, con la librería instalada, y en el directorio donde se encuentra el programa) python nombre_del_programa.py
+En estos programas:
+	1. Se generan y guardan las gráficas de los problemas en la dirección OUT/graficas
+ 

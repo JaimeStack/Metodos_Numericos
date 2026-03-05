@@ -1,0 +1,18 @@
+Tarea #5: Diferencias Finitas
+Hecho en Linux
+Compilación: gcc nombre_del_programa.c -lm -o nombre_del_programa
+Ejecución: ./nombre_del_programa #Q #K #phi_0 #phi_n #phi_n #n #L
+
+Ejemplo:
+1 gcc EcCalor.c -lm -o EcCalor ./EcCalor 1000.0 1.0 0.0 100.0 4.0 10.0
+NOTA: 	Es muy importante ingresar los números con el formato presentado, en punto flotante, si no el programa los tomará en cuenta como enteros 
+	y causará problemas de redondeo.
+
+En el programa:
+
+	1. Se leen los argumentos de la terminal
+	2. se asignan los valores a las variables
+	3. Se construye la matriz para diferencias finitas
+	4. Se construye el vector para diferencias finitas
+	5. Se factoriza y resuelve el sistema de ecuaciones utilizando la factorización LDLt
+	6. Se escribe un txt en la carpeta OUT con los resultados 

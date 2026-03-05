@@ -1,0 +1,27 @@
+Tarea #4: Factorización LU y Método de Cholesky
+Hecho en Linux
+Compilación: gcc nombre_del_programa.c -lm -o nombre_del_programa
+Ejecución para Crout: ./nombre_del_programa #arch_Matriz #arch_vector
+Ejecución para Cholesky: ./nombre_del_programa #arch_Matriz 
+
+ 
+
+Ejemplo:
+1 gcc CrouthAlgorithm.c -lm -o CrouthAlgorithm ./CroutAlgorithm IN/BigMatrix.txt IN/BigVector.txt  
+ 
+2 gcc Cholesky.c -lm -o Cholesky ./CroutAlgorithm IN/BigMatrix.txt
+
+En ambos programas principales:
+
+	1. Se leen los argumentos de la terminal
+	2. Se leen los archivos
+	3. Se factoriza de acuerdo al método elegido
+
+En el programa de crout:
+	
+	4. Se resuelve el sistema de ecuaciones
+	5. Se imprimen los archivos de texto con la solución
+
+En el programa de cholesky:
+
+	4. Se imprimen los resultados de la factorización en un archivo de texto  

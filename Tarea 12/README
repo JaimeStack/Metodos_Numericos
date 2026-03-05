@@ -1,0 +1,32 @@
+Tarea #12: Diferenciación y minimización de funciones
+Hecho en Linux
+
+Compilación para el programa del problema 1:
+gcc nombre_del_programa.c derivacion.c derivacion.h -lm -o nombre_del_programa
+
+Ejecución para el programa del problema 1:
+./nombre_del_programa
+
+Compilación para el programa del problema 2:
+gcc nombre_del_programa.c derivacion.c derivacion.h linalg.c linalg.h -lm -o nombre_del_programa
+
+Ejecución para el programa del problema 2:
+./nombre_del_programa
+
+Compilación para los programas de los problemas 7a y 7b:
+gcc nombre_del_programa linalg.c linalg.h solvers.c solvers.h derivacion.c derivacion.h -lm -o nombre_del_programa
+
+Ejecución para los programas de los problemas 7a y 7b:
+./nombre_del_programa
+
+Ejemplos:
+1 ./problema1
+2 ./problema2 
+3 ./problema7a
+4 ./problema7b
+
+
+En todos los programas: 
+	1. Se llaman las funciones de las librerías para resolver el problema 
+	2. Se escribe un archivo de texto en la carpeta OUT con los resultados
+ 
